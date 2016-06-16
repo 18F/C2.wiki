@@ -19,7 +19,7 @@ You can track our overall development and design progress by viewing our Trello 
 # User Research
 * Planning resources
 * Open questions
-* Research sprints
+* [[Research sprints]]
 
 # Style Guide
 * Visual redesign
