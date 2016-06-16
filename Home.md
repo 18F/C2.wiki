@@ -14,7 +14,7 @@ You can track our overall development and design progress by viewing XXX. We arc
 
 * [[Outcomes / OKRs]]
 * Team tools
-  * Trello
+  * [Trello[ (https://trello.com/b/kAW72R3m/c2-birthday-cake)
   * Mural.y
 
 # User Research
