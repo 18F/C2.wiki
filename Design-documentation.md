@@ -22,5 +22,5 @@ You can track our overall development and design progress by viewing our Trello 
 * [[Research sprints]]
 
 # Style Guide
-* Visual redesign
+* [[Visual style guide]]
 * Email template
