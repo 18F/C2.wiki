@@ -1,6 +1,6 @@
 Welcome! This wiki is home to design planning and roadmap documents for C2.
 
-# Principles
+## Principles
 This team follows human-centered design and development practices as best it can.
 
 ## Key Documents
