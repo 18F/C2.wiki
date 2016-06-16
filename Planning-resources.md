@@ -1,10 +1,10 @@
-* Recruiting
+### Recruiting
   * Email template
   * Ethnio
 
-* Learning goals
+### Learning goals
 
-* Checklist
+### Checklist
   * 3 Weeks before
   * 2 Weeks before
   * Week of
