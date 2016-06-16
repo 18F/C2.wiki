@@ -4,7 +4,7 @@ Welcome! This wiki is home to planning and roadmap documents for C2.
 # Key Documents
 * Experience Stories
 * Experience Roadmap
-* Experience Principles
+* [[Experience Principles]]
 
 # Current Initiatives
 * Outcomes / OKRs
