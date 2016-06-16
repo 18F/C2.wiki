@@ -19,3 +19,4 @@ Welcome! This wiki is home to planning and roadmap documents for C2.
 
 # Style Guide
 * Visual redesign
+* Email template
