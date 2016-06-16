@@ -1,4 +1,4 @@
-Welcome! This wiki is home to planning and roadmap documents for C2.
+Welcome! This wiki is home to design planning and roadmap documents for C2.
 
 # Principles
 # Key Documents
