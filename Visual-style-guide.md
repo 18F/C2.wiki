@@ -1,0 +1,1 @@
+Placeholder for image of visual style guide
