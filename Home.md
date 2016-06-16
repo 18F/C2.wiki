@@ -4,7 +4,6 @@ Welcome! This wiki is home to design planning and roadmap documents for C2.
 # Key Documents
 * Experience Stories
 * Experience Roadmap
-* [[Experience Principles]]
 
 # Current Initiatives
 Communicart or C2 launched on MM/DD/YYYY in partnership with XXXX. Throughout 2016, the team will continue to improve the functionality and design of the C2 application in order to make it more useful, maintainable and provide greater value to our customers.
