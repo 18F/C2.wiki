@@ -12,7 +12,7 @@ Communicart / C2 launched on MM/DD/YYYY in partnership with XXXX. Throughout 201
 
 You can track our overall development and design progress by viewing XXX. We archive learnings from each research sprint in the [[Research Sprints]] branch of this repo.
 
-* [[Outcomes / OKRs]]
+* [Outcomes / OKRs](Outcomes)
 * Team tools
   * [Trello] (https://trello.com/b/kAW72R3m/c2-birthday-cake)
   * Mural.y
