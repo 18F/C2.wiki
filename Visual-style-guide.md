@@ -1,1 +1,1 @@
-Placeholder for image of visual style guide
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Global%20Style.png)
