@@ -63,7 +63,7 @@ Now, we’re going to talk more specifically about the emails you receive from C
 * Now we’d like to walk through the emails your receive as a [role]:
 * Prompt: Send emails (vary by role)  
 
-Open your inbox. You should have received an email from us. 
+**Open your inbox.** You should have received an email from us. 
 Before you open it, take a look at the subject line. What are your thoughts on it?
 * Now, take a minute to open the email and read through it. 
 * What would you do next?
@@ -76,7 +76,7 @@ Before you open it, take a look at the subject line. What are your thoughts on i
 * Do you have suggestions for a better way of saying this? Any terms that may be unfamiliar to people? 
 * How does this compare to the emails you currently receive? (try to get to design vs text)
 
-RETURN TO TOP OF SECTION
+_Return to top of section_
 * If you could change anything about the emails you receive from C2, what changes would you make? Frequency? Relevance?  
 
 ###Wrapping up (5 minutes)
