@@ -1,61 +1,97 @@
+[Research Plan] (#research-plan)  
+[Conversation Guide] (#conversation-guide)  
+[Learnings] (#learnings)
+
+
 ## Research Plan  
-Before launching new email designs we wanted to validate improvements with users. Key questions to be answered were:  
+
+**Email redesign project goals:**
+* Develop a unified visual treatment for C2’s current and future emails
+* Provide the content and clear direction necessary to move a request forward
+* Identify opportunities for future email improvements  
+  
+Before launching C2's redesigned email templates we needed to validate updates were improvements for users.  
+
+**Key questions:**  
 * Are users able to accomplish the tasks of their role with the redesigned emails?
 * Is anything missing?
 * Does the new email content meet the needs of recipients?
 * Does the recipient understand why they are receiving the email, what the status of their request is, and what their next action is? 
 * When / how do recipients want to receive emails?
-* How do emails impact users’ overall experience of the process — e.g., do emails help reduce impact of stressful situations? 
-
+* How do emails impact users’ overall experience of the process — e.g., do emails help reduce impact of stressful situations?   
 
 ## Conversation Guide
-* Introductions
-  * Interviewer name, role
-  * Ask about role of interviewee
-* Goals of research
-  * Gather feedback on new version of request detail page
-  * Working draft- may need to talk through bugs but this is a good time to get feedback
-* Cover consent form (voluntary), recording session
-* Last house keeping - should be about 45-1hr. We’ll ask you to share your screen as you walk through the new version of the app.
+###Introduction (5 minutes)
 
-**Alternate open and closed view:** 
-* **Interviewer share new feature screen:** 
-  * What’s new with C2? 
-  * What kind of messaging do you receive from C2? 
-  * How do you currently learn about new features in C2 or other apps you use?
-* **Interviewee share screen:**
- _(If requester)_ As a first step we’re going to ask you to create a fake request that’s typical of a request you might make.
-_(Facilitator send link.)_ 
-* Take a minute to review this request and let me know what you see. 
-  * Tell me about the details of this request. 
-  * Who submitted it? Why? 
-  * Where is it in the process? 
-  * What would you do next?
-  * What information is available on this page? Is anything missing?
-  * Where would you expect to find attachments?
-  * How would you get back to the Requests page?
+Hi there! Thanks for agreeing to talk to me — I really appreciate it. My name is [X], and I’m joined by my colleagues [X].
 
-**Tasks by role:** I’d like to take a moment to have you complete a couple of tasks that you do on a regular basis. 
+Before we begin, I’d like to cover a few key topics and give you an overview of what will happen during this interview. 
 
-* **Requester**
-  * Imagine you need to update the description of the request to be more detailed. How would you expect to be able to do that?
-  * Now let’s change the amount to exactly 00.
-  * Finally, let’s pretend you went to 2 separate store to find the materials you needed. How would you add in additional information about a purchase? Is this how you would expect this to work? Is anything missing? 
-  * What if you wanted more information about line items? How would expect to find it? How would you want it to behave? 
+First — and you may already know this — I wanted to let you know that I work for 18F, which is part of the General Services Administration. 18F is a digital consultancy and design firm within GSA, and our goal is to build beautiful, useful digital products and services for the public. Right now, we’re working on improving certain aspects of the C2 platform to make it even easier to use.
 
-* **Budget**
-  * If a request doesn’t have enough detail and you need to add a comment, how would you go about doing that? Did that work as you expected? Is anything missing? What kind of information would you expect to find in this list? 
-  * Imagine the requester hasn’t filled out the function and SOC codes and it’s your job to add them. How would you expect to do that? 
-  * What would you expect to do next? How would you expect to save changes?
-  * Finally, let’s pretend the purchaser went to 2 separate store to buy the materials but made a mistake entering them in. How would you go about updating information in a line item? Is this how you would expect this to work? Is anything missing? 
-  * What if you wanted more information about line items? How would expect to find it? How would you want it to behave?          
+Today, we’re going to ask for your thoughts on the emails you get from C2 as part of the request and approval processes. During this interview, we’ll share updated versions of the emails you already receive from C2, and we’ll ask you about how you interact with these emails and the information you gain from them. Your stories will help us understand how we might make these emails even more informative. Please note that this is not a test — there are no right or wrong answers! Your honest opinions and observations will help us improve these emails as much as we can.
+
+Your participation is totally voluntary, and you’re free to leave at any time. With your permission, we’re going to record this session and take written notes. We will only use the information you share with us for research and analysis, and we will not share it with anyone outside of 18F. Additionally, we’ll make sure not to include your name in our notes or recordings.
+
+We recently emailed you a consent form — did you receive it? (Do you have any questions about it?) Please sign the form and return it to us by the end of the day.
+
+We’re just about ready to get started. The interview should take about an hour. If you need to take a break, just let me know, and also let me know if you have questions at any point in the process. At the end of the interview, I’ll ask if you have anything else to add, and my colleagues might also ask you some additional questions. This will be a great time for you to elaborate on topics you’d like to discuss in more detail.
+
+Do you have any questions?
+
+Let’s get started. 
+
+###Current (non-C2) email practices (10 minutes)
+* What service do you use for your email? 
+* How often do you send email? To whom/under what circumstances?
+* In general, how do you feel about using email to communicate (as opposed to using another communication method)? 
+
+###C2 general questions (5 minutes)
+Great! Thanks for sharing that. I’d now like to ask you a little bit about your experience with C2.
+* How long have you been using C2?
+* How many requests do you process a week?
+* How would you describe the overall experience of using C2?
+
+###C2 email questions (20 minutes)
+_(Ask these questions for each email the interviewee receives/each step of the flow we’re covering)_
+
+Now, we’re going to talk more specifically about the emails you receive from C2 as part of the [process name here] process. 
+
+* When and how do you check your email from C2?
+* Generally speaking, how urgently do you need to respond to/act on this type of email?
+* Please take a minute to share your screen (we have to make them presenter)
+* Now we’d like to walk through the emails your receive as a [role]:
+* Prompt: [Send email] (need list of emails for all user types)  
+
+Open your inbox. You should have received an email from us. 
+Before you open it, take a look at the subject line. What are your thoughts on it?
+* Now, take a minute to open the email and read through it. 
+* What would you do next?
+* What are your thoughts on it?
+* What is this email about?
+* How do you feel after reading it?
+* Is this what you would expect?
+* Is anything missing? What information would you have liked to see? 
+* Is there any information here you don’t need? 
+* Do you have suggestions for a better way of saying this? Any terms that may be unfamiliar to people? 
+* How does this compare to the emails you currently receive? (try to get to design vs text)
+
+RETURN TO TOP OF SECTION
+* If you could change anything about the emails you receive from C2, what changes would you make? Frequency? Relevance?  
+
+###Wrapping up (5 minutes)
+Thanks for taking the time to talk to us. The information you shared today will be extremely helpful as we work to improve C2’s emails.
+* Do you have any questions for me? Or are there any topics we covered that you’d like to discuss in more detail? 
+* Do you have additional thoughts about C2 emails that we didn’t get a chance to discuss today?
+
+Excellent! Have a great day. 
 
 ## Learnings
 ###Summary  
 The purpose of this research was to validate improvements made to the visual redesign of C2's email templates. The synthesis of this research resulted in minor adjustments to the layout and design of the emails prior to launch.  
 
 ###Participants  
-A cross-funcitonal team from 18F conducted 6 1hr sessions with a range of current C2 users.
+A cross-functional team from 18F conducted 6 1hr sessions with a range of current C2 users.
 * 1 Requesters
 * 1 Approvers
 * 2 Budget Analysts / reconciler
