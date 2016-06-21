@@ -1,4 +1,13 @@
-## Research Plan
+## Research Plan  
+Before launching new email designs we wanted to validate improvements with users. Key questions to be answered were:  
+* Are users able to accomplish the tasks of their role with the redesigned emails?
+* Is anything missing?
+* Does the new email content meet the needs of recipients?
+* Does the recipient understand why they are receiving the email, what the status of their request is, and what their next action is? 
+* When / how do recipients want to receive emails?
+* How do emails impact users’ overall experience of the process — e.g., do emails help reduce impact of stressful situations? 
+
+
 ## Conversation Guide
 * Introductions
   * Interviewer name, role
