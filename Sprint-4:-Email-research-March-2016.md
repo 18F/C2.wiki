@@ -46,6 +46,7 @@ _(Facilitator send link.)_
 The purpose of this research was to validate improvements made to the visual redesign of C2's email templates. The synthesis of this research resulted in minor adjustments to the layout and design of the emails prior to launch.  
 
 ###Participants  
+A cross-functional team conducted and participated in 6 1hr sessions with a range of current C2 users.
 * 1 Requesters
 * 1 Approvers
 * 2 Budget Analysts / reconciler
