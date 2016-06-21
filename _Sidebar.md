@@ -1,6 +1,7 @@
 **Key documents**  
 * [[Experience stories]]
-* [[Experience roadmap]]
+* [[Experience roadmap]]  
+
 **User Research**
 * [[Planning resources]]
 * [[Research sprints]]
@@ -9,7 +10,9 @@
   * [[Sprint 2: Interaction model December 2015]]
   * [[Sprint 3: Interaction model February 2016]]
   * [[Sprint 4: Email research March 2016]]
-  * [[Sprint 5: Interaction model June 2016]]
+  * [[Sprint 5: Interaction model June 2016]]  
+
 **Style guide**  
-* [[Visual style guide]]
+* [[Visual style guide]]  
+
 **Team tools**
