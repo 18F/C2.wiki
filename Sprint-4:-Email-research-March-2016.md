@@ -46,17 +46,25 @@ _(Facilitator send link.)_
 The purpose of this research was to validate improvements made to the visual redesign of C2's email templates. The synthesis of this research resulted in minor adjustments to the layout and design of the emails prior to launch.  
 
 ###Participants  
-A cross-functional team conducted and participated in 6 1hr sessions with a range of current C2 users.
+A cross-funcitonal team from 18F conducted 6 1hr sessions with a range of current C2 users.
 * 1 Requesters
 * 1 Approvers
 * 2 Budget Analysts / reconciler
 * 2 18F 
 
 ###Top 5 Insights
-1. Placeholder
-2. Placeholder
-3. Placeholder
-4. Placeholder
-5. Placeholder  
+1. Primary interaction with C2 for many users is email
+2. If emails contain necessary information approvals can be made from email
+3. Frequency and quanity of emails should be further researched
+4. "Completed" has different means for users and can be confusing
+5. Button in the middle of an email can lead users to assume the email is over
+6. There is confusion around who a "comment" goes to and who someone is "replying to"
+7. Knowing who the requester is is important, even if they are not the person submitting the request
+8. Subject line customization needs further research—needs vary by role
+9. Users requested the ability to "disapprove", have reminders for people to complete CL#s, and requesters to update request from "do not exceed" to exact amount
+10. The simplicity of C2 is what users value—users are work in gmail and google spreadsheets all day
+11. “I just want see my approval and if it’s moving.”  
+12. Timestamp is more useful than relative date—exact details are important because it is a record
+
 
 View our work! [Synthesis board]() 
