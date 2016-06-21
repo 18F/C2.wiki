@@ -52,10 +52,10 @@ A cross-funcitonal team from 18F conducted 6 1hr sessions with a range of curren
 * 2 Budget Analysts / reconciler
 * 2 18F 
 
-###Top 5 Insights
+###Top Insights
 1. Primary interaction with C2 for many users is email
 2. If emails contain necessary information approvals can be made from email
-3. Frequency and quanity of emails should be further researched
+3. Frequency and quantity of emails should be further researched
 4. "Completed" has different means for users and can be confusing
 5. Button in the middle of an email can lead users to assume the email is over
 6. There is confusion around who a "comment" goes to and who someone is "replying to"
@@ -66,5 +66,4 @@ A cross-funcitonal team from 18F conducted 6 1hr sessions with a range of curren
 11. “I just want see my approval and if it’s moving.”  
 12. Timestamp is more useful than relative date—exact details are important because it is a record
 
-
-View our work! [Synthesis board]() 
+View our work. [Synthesis board]() 
