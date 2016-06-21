@@ -61,7 +61,7 @@ Now, we’re going to talk more specifically about the emails you receive from C
 * Generally speaking, how urgently do you need to respond to/act on this type of email?
 * Please take a minute to share your screen (we have to make them presenter)
 * Now we’d like to walk through the emails your receive as a [role]:
-* Prompt: [Send email] (need list of emails for all user types)  
+* Prompt: Send emails (vary by role)  
 
 Open your inbox. You should have received an email from us. 
 Before you open it, take a look at the subject line. What are your thoughts on it?
