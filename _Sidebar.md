@@ -16,3 +16,5 @@
 * [[Visual style guide]]  
 
 **Team tools**
+  * [Trello] (https://trello.com/b/kAW72R3m/c2-birthday-cake)
+  * [Mural.y] (https://mural.co/)
