@@ -40,21 +40,19 @@
   * We believe providing clearer indication of status and current approvers will better communicate progress and next steps and lead to quicker approvals.
   * Success: Users describe the lifecycle of a request, current status, and next steps.  
 
-## Conversation Guide  
+## Conversation Guide    
 **Requester Guide:**
 _5 mins_
 * Introduction (who I am, what is 18F, why we value your time today).
 * Objectives (show prototypes developed from user feedback, validate that they meet your needs and expectations)
 * Overview of interview (first walk through the 2 prototypes we’ve developed, next have you complete tasks associated with scenarios, and finally get feedback on the prototypes.)  
 
-_10 mins (ALTERNATE ORDER OF PROTOTYPES with EACH PARTICIPANT)_
+_(Alternate order of prototypes with each participant)_
 * Prototype Initial Impressions
   * Let’s take a couple of minutes to explore. Please talk out loud and let me know what you see and how you expect it to work. Feel free to click around.
   * Describe what you see.
   * What are your initial impressions? What can you do?
   * Does this meet your expectations?  
-
-_20 mins (ALTERNATE ORDER OF PROTOTYPES with EACH PARTICIPANT)_  
 
 _You just got a glimpse of the 2 versions of the C2 app we are working on. Now we’d like to have you complete a few tasks. As you perform the tasks, please talk out loud so we can hear what you are thinking and better understand your experience._  
 
@@ -92,9 +90,9 @@ _Follow up questions_
 * How did this experience meet your expectations?
 * If you were sharing this with a colleague, what would you tell them about it?  What tips would you give them?
 
-**Emails**   
+**Requester Tasks - Emails**   
 
-_We’ve given you a glimpse at redesigned emails today. (If time, show again…_  
+We’ve given you a glimpse at redesigned emails today. _(If time, show again…)_  
 
 * Please take a minute to read through them emails and give me your initial thoughts.
 * Do you have any feedback about current C2 emails? 
