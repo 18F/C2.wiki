@@ -7,7 +7,7 @@
 * [[Research sprints]]
   * [[Ongoing: Feature Discovery]]
   * [[Sprint 1: Discovery October 2015]]
-  * [[Sprint 2: Interaction model December 2015]]
+  * [[Sprint 2: Search and interaction model December 2015]]
   * [[Sprint 3: Interaction model February 2016]]
   * [[Sprint 4: Email research March 2016]]
   * [[Sprint 5: Interaction model June 2016]]  
