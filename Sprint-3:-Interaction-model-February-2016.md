@@ -100,6 +100,38 @@ We’ve given you a glimpse at redesigned emails today. _(If time, show again…
 * Do you have any feedback about current C2 emails? 
 * How do they fit into your workflow?
 
+## Learnings
+
+_Insights and recommendations: https://docs.google.com/a/gsa.gov/presentation/d/180ONuNnc9P4wj8LQ1AgZT41xYrU0APHbNllcOH3-cgA/edit?usp=sharing_   
+
+**High level insights**
+*  **Approvals Ecosystem** C2 is one piece of a greater approvals ecosystem. People rely on external email approvals, maintain google docs, and update Pegasys in conjunction with C2. Flexible features, such as, adding observers and attaching documents allows teams to
+fit their processes to C2.  
+_“Mostly I look at my spreadsheet. C2 creates a number, so I put that in my spreadsheet.”_  
+_“The director approves [a request] and then I put it into C2. I attach her email to the request.”_  
+
+*  **Value of C2** C2 provides structure and accountability to the approval process that email alone lacks. Understanding the status of a request and who’s responsible provides information to move the request forward in a timely manner.  
+_“I put it in C2. It’s up to you guys to sign it and approve it.”_  
+_“As long as they know I’ve completed my part, I’m fine.”_
+
+*  **Role of Email** Email accounts for the majority of most people’s experience with C2. Email is convenient and already a part of people’s daily work routine. Many people process relatively few C2 requests—emails alert keep them up to date and aware of when they need to be active in the process. Going directly to the App to process requests becomes more desirable the more requests a person has.  
+_“I deal with my emails throughout the day.”_  
+
+* **Small Teams** In general, approval teams consist of a small group of people working together. When something isn’t clear or complete, they are likely to pick up the phone or 
+send an email directly to the person that can resolve it. A person’s name is valuable because it enhances trust and accountability.  
+_“I see these people all the time. It’s easy to remind them but with budget that’s different.”_ 
+
+* **Familiar is comfortable** People are comfortable with what they know and it can be hard to adjust to new systems. Gmail and Excel are systems that are integral to people’s work flow and familiar. With the right tools people were comfortable finding and interpreting information for themselves.  
+_“My ideal C2 is the same as before. It’s fine, it’ll just take some time to get used to it.”_  
+
+* **Balance simplicity and customization** Every team is unique. We are successful when our system is flexible enough to meet their needs and doesn’t require extensive customization. There is evidence that based on role type, people have different content needs. 
+
+
+ 
+
+
+
+
 
 
 
