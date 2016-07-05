@@ -40,7 +40,9 @@
   * We believe providing clearer indication of status and current approvers will better communicate progress and next steps and lead to quicker approvals.
   * Success: Users describe the lifecycle of a request, current status, and next steps.  
 
-## Conversation Guide    
+## Conversation Guide  
+_All roles: https://docs.google.com/a/gsa.gov/document/d/1CEkfnLqvZVAUu2S9ORrWC2I3A6_cu4IMG1SXacqWj70/edit?usp=sharing_  
+  
 **Requester Guide:**
 _5 mins_
 * Introduction (who I am, what is 18F, why we value your time today).
