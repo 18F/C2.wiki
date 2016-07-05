@@ -4,10 +4,10 @@ Welcome! This wiki is home to design planning and roadmap documents for C2.
 This team follows human-centered design and development practices as best it can.
 
 ### Key documents
-* [[Experience Principles]]
-* [[Experience Stories]]
-* [[Experience Roadmap]]
-* [[Service Blueprint]]
+* [[Experience principles]]
+* [[Experience stories]]
+* [[Service blueprint]]
+* [[Experience roadmap]]
 
 ### Current initiatives
 Communicart / C2 launched on 07/01/2016 in partnership with the Federal Acquisition Service of U.S. General Services Administration. Throughout 2016, the team will continue to improve the functionality and design of the application in order to make it more useful and maintainable while providing greater value to our customers.
