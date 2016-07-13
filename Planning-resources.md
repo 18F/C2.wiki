@@ -1,5 +1,5 @@
 ### Cadence
-  * Email template
+  * User-centered design
 
 ### Recruiting
   * Email template
