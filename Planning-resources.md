@@ -1,6 +1,8 @@
 ### Recruiting
   * Email template
-  * Ethnio
+  * Ethnio screener
+  * Rules around using Ethnio (work with Jeremy)
+
 
 ### Learning goals
 
