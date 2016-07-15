@@ -78,3 +78,67 @@ The design team conducted 11, 45 min video conversations with:
 * X, Budget Approvers
 * X, Reconcilers / Admin  
 
+**Visiting the request detail page**  
+* Participants interact with the Request page to check on the status of a request (or make a new request.)
+* The status of a request is about where it is in the process and who is the current owner.
+* Some users rely on the current division of requests by status to quickly understand what they need to look at.
+
+**Timeliness**  
+* Participants are expected to move request along in a timely manner and therefore prioritize work by date.
+* External systems like Pegasys or service center policies trigger timelines.
+* How long a request is sitting in a step is important information for users so they can “nudge a request along” if necessary.
+* Participant reflected the value of the timeline is to understand what has happened to a request and who to contact.
+* Seeing timing of key events [in the timeline] for a request is valuable for all users checking on status and for admins whose job it is to monitor the progress of requests.
+
+**Workflow**
+* Participants have developed workflows based on their understanding of the system and are averse to dealing with change or learning new systems.
+* Personal organizational methods vary from email inboxes to folder systems on their desktops to excel trackers or spreadsheets. These “trackers” unite information that resides in various financial systems.
+* Participants don't look to C2 to stay organized about the work that they need to do. 
+* The number of requests a user has influences their organizational system and use and need for search and sorting.
+
+**System of record**
+* Adding all the necessary attachments to a request is often the final step in "completing" a request. Some participants view request details to look for attachments.
+* Participants often print out request details to share with colleagues or auditors. It serves as proof of the process.
+* Exact dates are more valuable in a financial setting than relative dates.
+
+**Ease of use and learnability**
+* Participants want the system to be simple and easy to use so they can "get it and get out".
+* In general, participants found the new design to be user-friendly, informative, and intuitive. There is confusion around sorting and customization functionality.
+* A pinned left hand navigation has the benefit of always being available.
+* The categories are helpful but secondary to the ability to sort columns.
+* Defaults, dropdown for function codes, duplicate previous request
+* Adding budget feature to RWAs would provide value to approvers and decrease work.
+* Participants don't always know when features exist in C2.
+
+**Request category preferences**
+* The majority of participants looked to status and date to find and review a request. 
+* Some participants would find organizing requests by building type and requester valuable.
+* Additionally, others found that seeing requests organized by type of work would allow them to see past requests, reducing redundancy and time.
+* The variety of user needs validated a design solution that allows users to customize content and sort by attribute.
+
+**Definitions**
+* The understanding of pending and complete and the level of granularity that is valuable vary by role. 
+* Pending means that it’s awaiting financial approval. Some participants see the new for subcategories within pending.
+* Completed currently means has financial approval but many participant are not completed with a request when it is in the “completed” category.
+* In accounting words have specific meaning. One participant told us that completed means that a job / RWA is done.
+
+**Summary content**
+* Organizing requests by status and date and displaying FY#, amount, and description are most important to the majority of participants.
+* Displaying building number or type of work would be helpful to some users in prioritizing work and knowing who to follow up with.
+
+**Content customization**
+* Users like that they could turn on and off attributes displayed in request summaries because they "don't have to see everything."
+* The gear box on it's own was not discoverable or understandable.
+* Displaying the current owner in list view is useful in understanding who to contact
+* CL# is an important indicator for where a request is in the process. Participants found it valuable in the list view.
+* Users view the request details to see if documents have been attached.
+
+**Sorting by attributes of a request**
+* Users expect to be able to sort by attribute columns but it's unclear how that works. There was confusion between sort function and customizing columns and how it should work.
+* Sorting by team member or who "owns" a request would be valuable for some participants.
+* Participants who use search search by a variety of attributes including amount, FY#, and title.
+
+**Observers**
+* Requesters often (but not always) add the same group of people as observers.
+* Sometimes people forget to add an observer which creates more work or created the need for an admin role.
+* Allowing requesters to add observers when creating a request could reduce time and errors.
