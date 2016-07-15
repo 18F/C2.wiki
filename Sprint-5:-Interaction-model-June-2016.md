@@ -73,7 +73,7 @@ _Have user visit: https://invis.io/2Q7TBA48B#/170573551_List-LeftNavB-All_Copy_8
 
 ## Learnings
 **Summary**  
-The design team conducted 11, 45 min video conversations with: 
+The 18F team conducted 11, 45 min video conversations with active C2 users: 
 * X, Requesters
 * X, Budget Approvers
 * X, Reconcilers / Admin  
