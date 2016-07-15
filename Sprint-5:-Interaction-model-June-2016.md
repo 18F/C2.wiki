@@ -72,3 +72,9 @@ _Have user visit: https://invis.io/2Q7TBA48B#/170573551_List-LeftNavB-All_Copy_8
 * **[Approving Official]** Imagine you’ve been on vacation and come to this page to catch up on requests that need your attention. How might you do this?
 
 ## Learnings
+**Summary**  
+The design team conducted 11, 45 min video conversations with: 
+* X, Requesters
+* X, Budget Approvers
+* X, Reconcilers / Admin  
+
