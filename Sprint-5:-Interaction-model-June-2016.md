@@ -74,9 +74,10 @@ _Have user visit: https://invis.io/2Q7TBA48B#/170573551_List-LeftNavB-All_Copy_8
 ## Learnings
 **Summary**  
 The 18F team conducted 11, 45 min video conversations with active C2 users: 
-* X, Requesters
-* X, Budget Approvers
-* X, Reconcilers / Admin  
+* 4, Requesters
+* 3, Budget Approvers
+* 2, Reconcilers 
+* 2, Observers / Admins  
 
 **Visiting the request detail page**  
 * Participants interact with the Request page to check on the status of a request (or make a new request.)
