@@ -1,8 +1,3 @@
-### Cadence
-### Recruiting
-### Learning goals
-### Checklist
-
 [Cadence] (#cadence)  
 [Recruiting] (#recruiting)  
 [Learning Goals] (#learning-goals)
