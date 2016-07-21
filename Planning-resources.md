@@ -1,14 +1,25 @@
 ### Cadence
+### Recruiting
+### Learning goals
+### Checklist
+
+[Cadence] (#cadence)  
+[Recruiting] (#recruiting)  
+[Learning Goals] (#learning-goals)
+[Checklist] (#checklist)
+
+
+## Cadence
   * User-centered design
 
-### Recruiting
+## Recruiting
   * Email template
   * Ethnio screener
   * Rules around using Ethnio (work with Jeremy)
 
-### Learning goals
+## Learning Goals
 
-### Checklist
+## Checklist
   * 3 Weeks before
   * 2 Weeks before
   * Week of
