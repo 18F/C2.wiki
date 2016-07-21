@@ -1,6 +1,9 @@
 [Cadence] (#cadence)  
+
 [Recruiting] (#recruiting)  
+
 [Learning Goals] (#learning-goals)
+
 [Checklist] (#checklist)
 
 
