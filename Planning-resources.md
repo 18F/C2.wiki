@@ -7,7 +7,7 @@
 [Checklist] (#checklist)
 
 ## Learning Goals
-The 18F Team initially met before each research sprint to create learning goals, assign roles for team members, and develop a Research Plan that would serve as an outline for our research efforts. Operating on the principles of user-centered design and agile software development, we focused on a target audience of participants and planned for iterative cycles of recruiting/interviewing participants during our timeline.
+Before each research sprint write down learning goals, assign roles for team members, and develop a Research Plan that will serve as an outline for your research efforts. Keep the principles of user-centered design and agile software development on the top of your mind when focusing on a target audience of participants and plan for iterative cycles of recruiting/interviewing participants during your timeline.
 
 ### Key Questions ###
 
@@ -18,7 +18,7 @@ The 18F Team initially met before each research sprint to create learning goals,
   * How do we measure completion?
 
 ## Recruiting
-Recruiting was focused on federal employees located in the GSA National Capital Region (NCR) that had previously used the C2 platform. We found participants through initial C2 beta users, customer support feedback tickets, and from referrals by federal employees. We contacted participants by phone, email, and Google Hangout messaging.
+C2 platform is a platform for federal employees that is currently being piloted and tested among federal employees who are requesters, budget analysts, and approvers located in the GSA National Capital Region (NCR). Research can be initiated by pop-up questionnaires, initial list of beta users, customer support feedback tickets, and from referrals by federal employees. Participants who are federal employees should contacted by phone, email, and Google Hangout messaging.
 
 ### Email Template #1: ###
 
@@ -56,8 +56,10 @@ Recruiting was focused on federal employees located in the GSA National Capital 
 
 	The C2 Team
 
-### Ethnio ###
-Ethnio was used as an initial recruiting screener and for scheduling future interviews with participants. Ethnio is an online tool that streamlines recruiting and participant management. It is often used in conjunction with moderated remote research, in which researchers participants share their screen and think out loud as they perform various tasks.
+### Tools Used ###
+[Ethnio](https://ethn.io/) was used as an initial recruiting screener and for scheduling future interviews with participants. Ethnio is an online tool that streamlines recruiting and participant management. It is often used in conjunction with moderated remote research, in which researchers participants share their screen and think out loud as they perform various tasks.
+
+[Adobe Connect Web Conferencing Software](http://www.adobe.com/products/adobeconnect.html)
 
 ### Additional Resources ###
 [18F Methods on Recruiting Fundamentals](https://methods.18f.gov/fundamentals/recruiting/)
@@ -102,6 +104,7 @@ _[Inspired by Steve Krug's "Rocket Surgery Made Easy"](http://sensible.com/rsme.
 - [ ] Send reminder emails to participants (w/ what, when, where, why)
 
 ### Day of: ###
+- [ ] Team should include: 1 Facilitator/Moderator, 1-2 Notetakes, and additional Observers
 - [ ] Double-check software, hardware, logistics
 - [ ] Check recording software/hardware 1hr prior to interview
 - [ ] Print out Research Plan, Conversation Guide, and Checklist
