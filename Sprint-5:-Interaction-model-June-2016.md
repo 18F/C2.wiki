@@ -60,7 +60,7 @@ _Have user visit: http://ows.io/os/tj6bjk18_
 * Why are these categories helpful? 
 * What information are you looking for when you come to this page? 
 
-**List view (10 mins**  
+**List view (10 mins)**  
 
 _Have user visit: https://invis.io/2Q7TBA48B#/170573551_List-LeftNavB-All_Copy_8_
 
