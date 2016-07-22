@@ -124,3 +124,6 @@ _[Inspired by Steve Krug's "Rocket Surgery Made Easy"](http://sensible.com/rsme.
 ### Additional Resources ###
 [Steve Krug "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)
 
+[Google Ventures Research Sprint Methodology](https://katherinemichel.gitbooks.io/agile-sprint-playbook/content/google-ventures/google-ventures-research-sprint-methodology.html)
+
+[Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
