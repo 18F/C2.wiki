@@ -83,8 +83,6 @@ screen (or plan to bring a projector or large monitor)
 lunch 
   * 2 Weeks before
 - [ ] Get feedback on your list of tasks from the project team and stakeholders
-- [ ] Arrange incentives for participants (e.g., order gift certificates,
-requisition cash)
 - [ ] Start screening participants and scheduling them into time slots
 - [ ] Send “save the date” email inviting team members and stakeholders to
 attend
@@ -158,11 +156,8 @@ While the participant signs the consent form
 you observed
 - [ ] If it’s the last test of the day and you’ve been using a desktop computer,
 copy the screen recording files to a CD or thumb drive
-- [ ] Work individually
-- [ ] Compare
-- [ ] affinity mapping in Mural.ly
-- [ ] Mural.ly: Use it for research analysis and workshops. Get more info here. Access is immediate, but you’ll need to get permission from an admin to create rooms.
+- [ ] Mural.ly: Use it for research analysis and affinity mapping.
 
-### Additional Resources ###
+### Reference ###
 [Steve Krug "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)
 
