@@ -1,7 +1,7 @@
 Welcome! This wiki is home to design planning and roadmap documents for C2.
 
 ### Principles
-This team follows user-centered design and agile development practices as best it can.
+This team follows user-centered design and agile development practices as best as it can.
 
 ### Key documents
 * [[Experience principles]]
