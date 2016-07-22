@@ -65,101 +65,59 @@ Ethnio was used as an initial recruiting screener and for scheduling future inte
 ## Cadence
 In line with 18F's principles of user-centered design and agile software development cycles we conduct on-going user interviews so that we can start with user needs and meet their needs. This requires a review of existing user research/designs and validation of prototypes through usability testing. During our research sprints, we initiated pop-up feedback questionnaires, moderated usability testing, and user interviews about once a month.
 
-## Checklist
+## Checklists
+_[Inspired by Steve Krug's "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)_
 ### 3 weeks before: ###
-- [ ] Figure out what you’re going to be testing (site, wireframes, prototype,
-etc.)
-- [ ] Create your list of tasks to test
-- [ ] Decide what kind(s) of users you want to test with
-- [ ] “Advertise” for participants
-- [ ] Book a test room for the entire morning with Internet access, table or
-desk and two chairs, and speakerphone
-- [ ] Find a place near the test room for participants to sit and wait when they
-arrive
-- [ ] Book an observation room for the entire morning with Internet access,
-table and enough chairs for observers, speakerphone, and projector and
-screen (or plan to bring a projector or large monitor)
-- [ ] Book the observation room or a similar-size room for the debriefing
-lunch 
+- [ ] Meet with your team to discuss learning goals (who are we going to talk to?, what are we ging to create/test?, how many people are we going to talk to?, what questions do we want to ask?, what do we think we know?)
+- [ ] Assign roles for team members
+- [ ] Block off time & future dates for research on your calendar
+- [ ] Create a screener & content for emails, calls, and future conversations
+- [ ] Start reaching out potential participants or people who can refer you to participants 
+- [ ] Start drafting an initial research plan
+- [ ] Invite all team members & coordinate with colleagues for future interview days
+- [ ] Send initial emails for interview dates & time slots
+
 
 ### 2 weeks before: ###
-- [ ] Get feedback on your list of tasks from the project team and stakeholders
-- [ ] Start screening participants and scheduling them into time slots
-- [ ] Send “save the date” email inviting team members and stakeholders to
-attend
+- [ ] Send follow-up emails & make phone calls to participants
+- [ ] Schedule initial interviews and verify screening criteria
+- [ ] Schedule 15min breaks between interviews
+- [ ] Use a visual & shared team calendar for interview dates and times
+- [ ] Create an Adobe Connect meeting or Call-In phone number because that is what federal employees have access to and are familiar with
+- [ ] Send a reminder to clients, teammates, & interested parties to observe interviews
 
 ### Week of: ###
-- [ ] Send email to the participants with directions, parking instructions,
-location of the test room, name and phone number of someone to call on
-the test day if they’re late or lost, and the non-disclosure agreement if
-you’re using one
-- [ ] Line up a stand-by participant in case of a no-show
-- [ ] If this is your first round of testing, install and test the screen recording
-and screen sharing software
-- [ ] Call participants to reconfirm and ask if they have any questions
-- [ ] Email reminder to observers
-- [ ] Finish writing the scenarios
-- [ ] Do a pilot test of the scenarios
-- [ ] Get any user names/passwords and sample data needed for the test (e.g.,
-account and network log-ins, dummy credit card numbers, or test
-accounts)
-- [ ] Make copies of handouts for participants
-- [ ] Recording consent form
-- [ ] Sets of the scenarios on individual pieces of paper
-- [ ] Extra copies of the nondisclosure agreement (if using one)
-- [ ] Make copies of handouts for observers
-- [ ] Instructions for Usability Test Observers
-- [ ] List of scenarios
-- [ ] Copy of the test script
-- [ ] Recruit someone to manage the observation room for you, and give
-him/her a copy of the Hall Monitor’s Guide
-- [ ] Make sure incentives for participants are ready
-- [ ] Make sure you have your USB microphone, external speakers, extension
-cords, and thumb drive or CDs for screen recording files
-- [ ] Order snacks and beverages for the observation room
-- [ ] Verify that no one has double-booked your test and observation rooms
-- [ ] Find someone (your Designated Greeter) who can welcome the
-participants when they arrive, give them a comfortable place to sit while
-they’re waiting, and then escort them to the test room when you’re ready
-to start 
+- [ ] Send reminder emails to participants (w/ what, when, where, why)
+- [ ] Refine Research Plan and Conversation Guide
+- [ ] Practice a dry-run of user research session with teammates
+- [ ] Make follow-up calls to participants to confirmation date and time of interview 
+- [ ] Test activities & prototypes for interviews
+- [ ] Test software, hardware, logistics of interviews
+- [ ] Send consent form to participants
+- [ ] Assign team member roles for interviews
+- [ ] Send a reminder to clients, teammates, & interested parties to observe interviews
+- [ ] Create a contingency plan & have backups for software, hardware, logistics
+
+### Day before: ###
+- [ ] Send reminder emails to participants (w/ what, when, where, why)
 
 ### Day of: ###
-- [ ] Order lunch for the debriefing
-- [ ] Put observer handouts in the observation room
-- [ ] Make sure whatever you’re testing is installed on the test computer or
-accessible via the Internet and is working
-- [ ] Test the screen recorder: do a short recording (including audio) and play
-it back
-- [ ] Test screen sharing (video and audio) with the observation room
-- [ ] Turn off or disable anything on the test computer that might interrupt the
-test (e.g., email or instant messaging, calendar event reminders,
-scheduled virus scans)
-- [ ] Create bookmarks for any pages you’ll need to open during the test
-- [ ] Make sure you have any phone numbers you might need:
-Observation room: _________________
-Test room: _________________
-Greeter: _________________
-Developer: _________________ (for problems with prototype)
-IT contact: _________________ (for network or server problems)
-- [ ] Make sure the speakerphones in the observation room and test room are
-working
-- [ ] Start screen sharing session, if necessary
-- [ ] Reload sample data, if necessary
-- [ ] Clear the browser history
-- [ ] Open a “neutral” page (e.g., Google) in the Web browser
-While the participant signs the consent form
-- [ ] Start the screen recorder!
-- [ ] Stop the screen recorder!
-- [ ] Save the recording!
-- [ ] End the screen sharing session, if necessary
+- [ ] Double-check software, hardware, logistics
+- [ ] Check recording software/hardware 1hr prior to interview
+- [ ] Print out Research Plan, Conversation Guide, and Checklist
+- [ ] Check-in with teammates and confirm time of interview
+- [ ] Review participant names, roles, and contact information
+- [ ] Following interview, thank participants for their time and feedback
+- [ ] Write down top 5 takeaways immediately following interviews
 
 ### Synthesis: ###
-- [ ] Take time before the next session to jot down a few notes about things
-you observed
-- [ ] If it’s the last test of the day and you’ve been using a desktop computer,
-copy the screen recording files to a CD or thumb drive
-- [ ] Mural.ly: Use it for research analysis and affinity mapping.
+- [ ] Share notes and upload to shared document, Mural.ly, whiteboard
+- [ ] Use Mural.ly for research analysis and affinity mapping
+- [ ] Create multiple Mural.ly boards and conduct individual affinity maps
+- [ ] Create team affinity maps
+- [ ] Summarize insights, observations, and findings
+- [ ] Send thank you to participants
 
-### Reference ###
+### Additional Resources ###
 [Steve Krug "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)
 
