@@ -162,3 +162,7 @@ copy the screen recording files to a CD or thumb drive
 - [ ] Compare
 - [ ] affinity mapping in Mural.ly
 - [ ] Mural.ly: Use it for research analysis and workshops. Get more info here. Access is immediate, but you’ll need to get permission from an admin to create rooms.
+
+### Additional Resources ###
+[Steve Krug "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)
+
