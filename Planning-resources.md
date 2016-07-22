@@ -66,7 +66,7 @@ Ethnio was used as an initial recruiting screener and for scheduling future inte
 In line with 18F's principles of user-centered design and agile software development cycles we conduct on-going user interviews so that we can start with user needs and meet their needs. This requires a review of existing user research/designs and validation of prototypes through usability testing. During our research sprints, we initiated pop-up feedback questionnaires, moderated usability testing, and user interviews about once a month.
 
 ## Checklist
-  * 3 Weeks before
+  ### 3 Weeks before: ###
 - [ ] Figure out what you’re going to be testing (site, wireframes, prototype,
 etc.)
 - [ ] Create your list of tasks to test
@@ -81,12 +81,12 @@ table and enough chairs for observers, speakerphone, and projector and
 screen (or plan to bring a projector or large monitor)
 - [ ] Book the observation room or a similar-size room for the debriefing
 lunch 
-  * 2 Weeks before
+  ### 2 Weeks before: ###
 - [ ] Get feedback on your list of tasks from the project team and stakeholders
 - [ ] Start screening participants and scheduling them into time slots
 - [ ] Send “save the date” email inviting team members and stakeholders to
 attend
-  * Week of
+  ### Week of: ###
 - [ ] Send email to the participants with directions, parking instructions,
 location of the test room, name and phone number of someone to call on
 the test day if they’re late or lost, and the non-disclosure agreement if
@@ -120,7 +120,7 @@ cords, and thumb drive or CDs for screen recording files
 participants when they arrive, give them a comfortable place to sit while
 they’re waiting, and then escort them to the test room when you’re ready
 to start 
-  * Day of
+  ### Day of: ###
 - [ ] Order lunch for the debriefing
 - [ ] Put observer handouts in the observation room
 - [ ] Make sure whatever you’re testing is installed on the test computer or
@@ -149,9 +149,7 @@ While the participant signs the consent form
 - [ ] Stop the screen recorder!
 - [ ] Save the recording!
 - [ ] End the screen sharing session, if necessary
-
-
-  * Synthesis
+  ### Synthesis: ###
 - [ ] Take time before the next session to jot down a few notes about things
 you observed
 - [ ] If it’s the last test of the day and you’ve been using a desktop computer,
