@@ -60,7 +60,7 @@ Recruiting was focused on federal employees located in the GSA National Capital 
 Ethnio was used as an initial recruiting screener and for scheduling future interviews with participants. Ethnio is an online tool that streamlines recruiting and participant management. It is often used in conjunction with moderated remote research, in which researchers participants share their screen and think out loud as they perform various tasks.
 
 ### Additional Resources ###
-[18F Methods](https://methods.18f.gov/fundamentals/recruiting/)
+[18F Methods on Recruiting Fundamentals](https://methods.18f.gov/fundamentals/recruiting/)
 
 ## Cadence
 In line with 18F's principles of user-centered design and agile software development cycles we conduct on-going user interviews so that we can start with user needs and meet their needs. This requires a review of existing user research/designs and validation of prototypes through usability testing. During our research sprints, we initiated pop-up feedback questionnaires, moderated usability testing, and user interviews about once a month.
