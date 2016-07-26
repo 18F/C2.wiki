@@ -1,16 +1,12 @@
 [Learning Goals] (#learning-goals)
-
 [Recruiting] (#recruiting)  
-
 [Cadence] (#cadence)  
-
 [Checklist] (#checklist)
 
 ## Learning Goals
-Before each research sprint write down learning goals, assign roles for team members, and develop a Research Plan that will serve as an outline for your research efforts. Keep the principles of user-centered design and agile software development on the top of your mind when focusing on a target audience of participants and plan for iterative cycles of recruiting/interviewing participants during your timeline.
+Before each research sprint identify your learning goals and develop a research plan that will serve as your guide for research. 
 
-### Key Questions ###
-
+**Key Questions**
   * Who are the participants?
   * What questions do we want to ask? and why?
   * How are we going to structure the conversation?
@@ -18,15 +14,15 @@ Before each research sprint write down learning goals, assign roles for team mem
   * How do we measure completion?
 
 ## Recruiting
-C2 platform is a platform for federal employees that is currently being piloted and tested among federal employees who are requesters, budget analysts, and approvers located in the GSA National Capital Region (NCR). Research can be initiated by pop-up questionnaires, initial list of beta users, customer support feedback tickets, and from referrals by federal employees. Participants who are federal employees should contacted by phone, email, and Google Hangout messaging.
+C2 platform is an application for GSA employees. It is being piloted and iteratively developed with federal employees in the National Capital Region (NCR). Research participants have been identified from our current user base, beta users of new features, and by reaching out to users who have submitted support tickets.
+
+It's helpful to develop a communication plan that supports your recruiting goals. Following are examples of emails for reaching out to potential participants.
 
 ### Email Template #1: ###
 
-	Hi [NAME],
+	Hi,
 
-	Greetings! We wanted to send a brief update on some changes to the Communicart (C2) Website.
-
-	These past few months, we’ve been working hard to improve C2. Based on feedback from users like you, we’ve made the platform easier to navigate and have updated some elements of the design.
+	Greetings! These past few months, we’ve been working hard to improve C2. Based on feedback from users like you, we’ve made the platform easier to navigate and have updated the design.
 
 	Our new version of C2 will be available in the next two weeks, and we’d love for you to give it a try. If you’re interested in trying it, please reply to this email to let us know. 
 
@@ -38,92 +34,66 @@ C2 platform is a platform for federal employees that is currently being piloted 
 
 	The C2 Team
 
-### Email Template #2: ###
-
-	Hi [NAME],
-
-	Greetings! These past few months, we’ve been working hard to improve C2. Based on feedback from users like you, we’ve made the platform easier to navigate and have updated some elements of the design.
-
-	We wanted to reach out and see if you would be willing to:
-
-	1) Try out a new version of C2 the next time you login?
-
-	2) Provide feedback on new design prototypes during a 45 min interview the week of [DATE]?
-
-	If you have questions, please don’t hesitate to ask, and thanks again for your continued feedback.
-
-	Thank you,
-
-	The C2 Team
+###Scheduling###
 
 ### Tools Used ###
-[Ethnio](https://ethn.io/) was used as an initial recruiting screener and for scheduling future interviews with participants. Ethnio is an online tool that streamlines recruiting and participant management. It is often used in conjunction with moderated remote research, in which researchers participants share their screen and think out loud as they perform various tasks.
-
+[Ethnio](https://ethn.io/)
 [Adobe Connect Web Conferencing Software](http://www.adobe.com/products/adobeconnect.html)
 
 ### Additional Resources ###
 [18F Methods on Recruiting Fundamentals](https://methods.18f.gov/fundamentals/recruiting/)
 
 ## Cadence
-In line with 18F's principles of user-centered design and agile software development cycles we conduct on-going user interviews so that we can start with user needs and meet their needs. This requires a review of existing user research/designs and validation of prototypes through usability testing. During our research sprints, we initiated pop-up feedback questionnaires, moderated usability testing, and user interviews about once a month.
+In line with 18F's principles of user-centered design and agile software development cycles our goal is to always be testing in order to understand and meeting user needs. The C2 team conducts discovery research at the beginning of each initiative and usability testing throughout the design and validation phases of projects.
 
 ## Checklists
-_[Inspired by Steve Krug's "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)_
-### 3 weeks before: ###
-- [ ] Meet with your team to discuss learning goals (who are we going to talk to?, what are we ging to create/test?, how many people are we going to talk to?, what questions do we want to ask?, what do we think we know?)
-- [ ] Assign roles for team members
-- [ ] Block off time & future dates for research on your calendar
-- [ ] Create a screener & content for emails, calls, and future conversations
-- [ ] Start reaching out potential participants or people who can refer you to participants 
-- [ ] Start drafting an initial research plan
-- [ ] Invite all team members & coordinate with colleagues for future interview days
-- [ ] Send initial emails for interview dates & time slots
 
+### 3 weeks before: ###
+- [ ] As a team identify learning goals (who are we going to talk to?, what are we ging to create/test?, how many people are we going to talk to?, what questions do we want to ask?, what do we think we know?)
+- [ ] Assign research responsibilities to team members
+- [ ] Schedule blocks of time you and your team can be available for research in advance
+- [ ] Create a recruitment plan that identifies target audiences, and includes emails and conversation guides for reaching out to participants
+- [ ] Reach out to potential participants or people who can refer you to participants 
+- [ ] Send initial emails for interview dates & time slots
+- [ ] Draft an initial research plan
 
 ### 2 weeks before: ###
-- [ ] Send follow-up emails & make phone calls to participants
-- [ ] Schedule initial interviews and verify screening criteria
-- [ ] Schedule 15min breaks between interviews
-- [ ] Use a visual & shared team calendar for interview dates and times
-- [ ] Create an Adobe Connect meeting or Call-In phone number because that is what federal employees have access to and are familiar with
-- [ ] Send a reminder to clients, teammates, & interested parties to observe interviews
+- [ ] Send follow-up emails & make phone calls to potential participants
+- [ ] Schedule initial interviews and verify criteria
+- [ ] Schedule sufficient breaks between interviews to debrief with team members
+- [ ] Use tools familiar to participants that allow for video and screen sharing capabilities
+- [ ] Send a reminder emails to team members and partners with research details
+- [ ] Create research prompts and design for interviews
 
 ### Week of: ###
-- [ ] Send reminder emails to participants (w/ what, when, where, why)
-- [ ] Refine Research Plan and Conversation Guide
-- [ ] Practice a dry-run of user research session with teammates
-- [ ] Make follow-up calls to participants to confirmation date and time of interview 
-- [ ] Test activities & prototypes for interviews
-- [ ] Test software, hardware, logistics of interviews
-- [ ] Send consent form to participants
+- [ ] Refine research plan and conversation guide
+- [ ] Test software, hardware, logistics of interviews, create note taking repository
+- [ ] Conduct a dry-run of research session with teammates
 - [ ] Assign team member roles for interviews
-- [ ] Send a reminder to clients, teammates, & interested parties to observe interviews
 - [ ] Create a contingency plan & have backups for software, hardware, logistics
 
 ### Day before: ###
-- [ ] Send reminder emails to participants (w/ what, when, where, why)
+- [ ] Send reminder emails or make confirmation phone calls to participants. Include interview details: what, when, where, why, and consent form
 
 ### Day of: ###
-- [ ] Team should include: 1 Facilitator/Moderator, 1-2 Notetakes, and additional Observers
+- [ ] Research team includes: 1 facilitator/moderator, 1-2 notetakers, and additional observers if appropriate based on the format
 - [ ] Double-check software, hardware, logistics
 - [ ] Check recording software/hardware 1hr prior to interview
-- [ ] Print out Research Plan, Conversation Guide, and Checklist
-- [ ] Check-in with teammates and confirm time of interview
+- [ ] Print out conversation guide
 - [ ] Review participant names, roles, and contact information
-- [ ] Following interview, thank participants for their time and feedback
-- [ ] Write down top 5 takeaways immediately following interviews
+- [ ] Following interview protocol, be respectful and considerate throughout 
+- [ ] Debrief immediately following interview — include top takeaways from interview in notes
 
 ### Synthesis: ###
 - [ ] Share notes and upload to shared document, Mural.ly, whiteboard
-- [ ] Use Mural.ly for research analysis and affinity mapping
-- [ ] Create multiple Mural.ly boards and conduct individual affinity maps
-- [ ] Create team affinity maps
+- [ ] Use Mural.ly for research analysis and affinity mapping (individually or as a group)
 - [ ] Summarize insights, observations, and findings
-- [ ] Send thank you to participants
+- [ ] Share learnings with team and partners 
+- [ ] update the wiki with research details and learnings
 
 ### Additional Resources ###
+[Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
 [Steve Krug "Rocket Surgery Made Easy"](http://sensible.com/rsme.html)
-
 [Google Ventures Research Sprint Methodology](https://katherinemichel.gitbooks.io/agile-sprint-playbook/content/google-ventures/google-ventures-research-sprint-methodology.html)
 
-[Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
+
