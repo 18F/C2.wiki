@@ -18,7 +18,7 @@ You can track our overall development and design progress by viewing XXX. We arc
 
 
 ### User research
-* [[Planning resources]]
+* [[Research planning resources]]
 * [[Research sprints]]
 
 ### Style guide
