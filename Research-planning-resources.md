@@ -1,10 +1,13 @@
+[Cadence] (#cadence)  
 [Learning Goals] (#learning-goals)  
 [Recruiting] (#recruiting)  
-[Cadence] (#cadence)  
 [Checklist] (#checklist)
 
+## Cadence
+In line with 18F's principles of user-centered design and agile software development cycles our goal is to always be testing. The C2 team conducts discovery research at the beginning of each initiative to understand needs and usability testing throughout the design and validation phases of projects.
+
 ## Learning Goals
-Before each research sprint identify your learning goals and develop a research plan that will serve as your guide for research. 
+Get started by identifying learning goals for research sprint. They will assist in the development of your research plan and guide the design of activities. 
 
 **Key questions to be answered**
   * Who are we going to talk to?
@@ -16,7 +19,14 @@ Before each research sprint identify your learning goals and develop a research 
 ## Recruiting
 C2 platform is an application for GSA employees. It is being piloted and iteratively developed with federal employees in the National Capital Region (NCR). Research participants have been identified from our current user base, beta users of new features, and by reaching out to users who have submitted support tickets.
 
-It's helpful to develop a communication plan that supports your recruiting goals. Following are examples of emails for reaching out to potential participants.
+It's helpful to develop a communication plan that supports your recruiting goals. 
+
+**Communication tips:**  
+* Be concise, clear, and friendly
+* Set expectations and follow-up
+* Be respectful of participants time
+
+Following is an examples of an email for reaching out to potential participants.
 
 ### Email Template #1: ###
 
@@ -24,7 +34,7 @@ It's helpful to develop a communication plan that supports your recruiting goals
 
 	Greetings! These past few months, we’ve been working hard to improve C2. Based on feedback from users like you, we’ve made the platform easier to navigate and have updated the design.
 
-	Our new version of C2 will be available in the next two weeks, and we’d love for you to give it a try. If you’re interested in trying it, please reply to this email to let us know. 
+	Our new version of C2 will be available in the next two weeks, and we’d love for you to give it a try. If you’re interested, please reply to this email to let us know. 
 
 	We’ll adjust your account settings, and the next time you use C2, you’ll notice the new page! (If it doesn’t suit you, you can choose to go back to the previous version.) Of course, we’d love any feedback you’d care to share; just complete the on-page feedback form if you have observations.
 
@@ -34,17 +44,13 @@ It's helpful to develop a communication plan that supports your recruiting goals
 
 	The C2 Team
 
-###Scheduling###
-
-### Tools Used ###
+### Potential Tools ###
 [Ethnio](https://ethn.io/)
 [Adobe Connect Web Conferencing Software](http://www.adobe.com/products/adobeconnect.html)
+Google hangouts
 
 ### Additional Resources ###
 [18F Methods on Recruiting Fundamentals](https://methods.18f.gov/fundamentals/recruiting/)
-
-## Cadence
-In line with 18F's principles of user-centered design and agile software development cycles our goal is to always be testing in order to understand and meeting user needs. The C2 team conducts discovery research at the beginning of each initiative and usability testing throughout the design and validation phases of projects.
 
 ## Checklists
 
