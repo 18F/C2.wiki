@@ -6,12 +6,12 @@
 ## Learning Goals
 Before each research sprint identify your learning goals and develop a research plan that will serve as your guide for research. 
 
-**Key Questions**
-  * Who are the participants?
-  * What questions do we want to ask? and why?
-  * How are we going to structure the conversation?
-  * What are the tasks related to our learning goals?
-  * How do we measure completion?
+**Key questions to be answered**
+  * Who are we going to talk to?
+  * What do we want to learn? and why?
+  * How are we going to structure the conversation? How much time do we need?
+  * What are the user tasks related to our learning goals?
+  * How do we measure success?
 
 ## Recruiting
 C2 platform is an application for GSA employees. It is being piloted and iteratively developed with federal employees in the National Capital Region (NCR). Research participants have been identified from our current user base, beta users of new features, and by reaching out to users who have submitted support tickets.
