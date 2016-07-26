@@ -5,7 +5,7 @@
 * [[Experience roadmap]]  
 
 **User Research**
-* [[Planning resources]]
+* [[Research planning resources]]
 * [[Research sprints]]
   * [[Pre-launch]]
   * [[Ongoing: Feature Discovery]]
