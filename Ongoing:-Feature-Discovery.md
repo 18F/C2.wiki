@@ -9,12 +9,12 @@
 [Usability Testing] (#usability-testing)
 
 ## Beta User Follow-up
-The 18F team conducted follow-up with current C2 beta users to better understand their needs and feedback.
+The 18F team conducted follow-up conversations with current C2 beta users to better understand their needs and feedback.
 
 https://docs.google.com/a/gsa.gov/document/d/1byhTpB69wAuIllT_t0KueUgIjFEZWi6uZikn5Z01IYY/edit?usp=sharing
 
 ## Budget Experience
-We initiated a series of conversations to better understand the reconciler experience and how C2 can better support them. We interviewed people with the roles of Service Center Supervisors, Reconcilers, and Budget Analysts.
+We initiated a series of conversations to better understand the Reconciler experience and how C2 can better support them. We interviewed people with the roles of Service Center Supervisors, Reconcilers, and Budget Analysts.
 
 https://docs.google.com/a/gsa.gov/document/d/1wjbpw9ZLPaWuNq9tQN-I9KTAE_rgbV50nqPWMD5QUbs/edit?usp=sharing
 
@@ -25,7 +25,7 @@ https://docs.google.com/a/gsa.gov/spreadsheets/d/17qGfLCGFv7WIgTh1Jk-BDO3l2SNnw4
 https://docs.google.com/a/gsa.gov/document/d/1JDlwMrblAJjYcqRqOPrpHGQcRMO2c6Z1qpNudXET7Ls/edit?usp=sharing
 
 ## Emergency Request
-We spoke with a requester to understand what their needs were in using C2 for emergency issues. We learned that some people aren’t using C2 for emergency issues, there are different tiers, and there is an emergency request hotline for approval.
+We spoke with a Requester to understand what their needs were in using C2 for emergency issues. We learned that some people aren’t using C2 for emergency issues, there are different tiers, and there is an emergency request hotline for approval.
 
 https://docs.google.com/a/gsa.gov/document/d/1nFis-yDfYvEvu4S33Cb5naMgZ-84vvutlSI4DmwlX_0/edit?usp=sharing
 
