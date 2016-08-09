@@ -1,4 +1,4 @@
-Welcome! This wiki is home to design planning and roadmap documents for C2.
+Welcome! This wiki is home to C2's design documentation and planning.
 
 ### Principles
 This team follows user-centered design and agile development practices as best as it can.
