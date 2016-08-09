@@ -6,7 +6,8 @@
 * [Project OKRs](https://docs.google.com/document/d/1dQ-f_ctLif4cj5eIZgi4fMGP_CgDg77FWfX98SjQRGk/edit)
 
 **User Research**
-* [[Research planning resources]]
+* [[Research planning resources]]  
+
 **Research sprints**
   * [[Pre-launch]]
   * [[Ongoing: Feature Discovery]]
