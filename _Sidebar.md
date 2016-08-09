@@ -2,7 +2,7 @@
 * [[Experience principles]]
 * [[Experience stories]]
 * [[Service blueprint]]
-* [Experience roadmap](http://mur.al/b5eAWNRd).   
+* [Experience roadmap](http://mur.al/b5eAWNRd)   
 
 **User Research**
 * [[Research planning resources]]
