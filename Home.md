@@ -14,7 +14,7 @@ Communicart / C2 launched on 07/01/2016 in partnership with the Federal Acquisit
 
 You can track our overall development and design progress by viewing XXX. We archive learnings from each research sprint in the [[Research Sprints]] area of this wiki.
 
-* [Outcomes / OKRs](Outcomes)
+* [OKRs](https://docs.google.com/document/d/1dQ-f_ctLif4cj5eIZgi4fMGP_CgDg77FWfX98SjQRGk/edit)
 
 
 ### User research
