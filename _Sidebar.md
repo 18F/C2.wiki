@@ -7,7 +7,7 @@
 
 **User Research**
 * [[Research planning resources]]
-* [[Research sprints]]
+**Research sprints**
   * [[Pre-launch]]
   * [[Ongoing: Feature Discovery]]
   * [[Sprint 1: Discovery October 2015]]
