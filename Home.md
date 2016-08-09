@@ -19,7 +19,7 @@ You can track our overall development and design progress by viewing our trello 
 
 ### User research
 * [[Research planning resources]]
-* [[Research sprints]]  
+* *Research sprints*  
   * [[Ongoing: Feature Discovery]]
   * [[Sprint 1: Discovery October 2015]]
   * [[Sprint 2: Search and Interaction model December 2015]]
