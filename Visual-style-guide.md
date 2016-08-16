@@ -1,7 +1,8 @@
-![](https://github.com/18F/C2/blob/master/doc/wiki_images/Global%20Style.png)
+C2's visual style guide is an in progress document.
 
 ## Logo
-
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Logo.png)
+[https://drive.google.com/open?id=0B5cw7Ca2CjsycDF0X3lHRkVlak0](Download logo file)
 ## Foundation
 ### Typography
 ### Color palette
