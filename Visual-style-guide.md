@@ -4,6 +4,7 @@ C2's visual style guide is an in progress document.
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Logo.png)
 [https://drive.google.com/open?id=0B5cw7Ca2CjsycDF0X3lHRkVlak0](Download logo file)
 ## Foundation
+[https://github.com/18F/C2/blob/master/doc/wiki_images/C2%20Style%20Guide%20v3.sketch](Download master sketch file)
 ### Typography
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Typography.png)
 ### Color palette
