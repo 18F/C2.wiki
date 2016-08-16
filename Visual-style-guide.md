@@ -30,6 +30,7 @@ We are using a responsive grid framework from Foundation.
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Add:remove%20pattern.png)
 ### Modals
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Modals.png)
+### Tool tips
 ### Footer
 
 ## Email components
