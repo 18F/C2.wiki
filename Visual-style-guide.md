@@ -31,7 +31,7 @@ We are using a responsive grid framework from Foundation.
 ### Modals
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Modals.png)
 ### Tool tips
-### Footer
+
 
 ## Email components
 ### Title
