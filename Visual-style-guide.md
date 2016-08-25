@@ -13,22 +13,26 @@ We are using a responsive grid framework from Foundation.
 # Page elements
 ## Navigation
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Navigation.png)
+## Action Bar
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Action%20bar.png)
 ## Search
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Search.png)
 ## Tables
-
-## Cards
-
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/tables.png)
+## Request title
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Request%20title.png)
+## Request details (summary and modify)
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Request%20details.png)
 ## Buttons
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Buttons.png)
 ## Form fields
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Form%20fields.png)
 ## Add / remove pattern
-![](https://github.com/18F/C2/blob/master/doc/wiki_images/Add:remove%20pattern.png)
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/%20remove%20pattern.png)
 ## Modals
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Modals.png)
 ## Tool tips
-
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Tool%20tips.png)
 
 # Email components
 ### Title
