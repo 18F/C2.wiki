@@ -9,11 +9,10 @@
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Buttons.png)
 ## Form fields
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Form%20fields.png)
-## Grid
-We are using a responsive grid framework from Foundation.
-
 
 # Page elements
+## Grid
+We are using a responsive grid framework by Foundation.
 ## Navigation
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Navigation.png)
 ## Action Bar
