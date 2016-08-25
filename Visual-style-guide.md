@@ -5,6 +5,10 @@
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Typography.png)
 ## Color palette
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Color%20palette.png)
+## Buttons
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Buttons.png)
+## Form fields
+![](https://github.com/18F/C2/blob/master/doc/wiki_images/Form%20fields.png)
 ## Grid
 We are using a responsive grid framework from Foundation.
 
@@ -22,10 +26,6 @@ We are using a responsive grid framework from Foundation.
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Request%20title.png)
 ## Request details (summary and modify)
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Request%20details.png)
-## Buttons
-![](https://github.com/18F/C2/blob/master/doc/wiki_images/Buttons.png)
-## Form fields
-![](https://github.com/18F/C2/blob/master/doc/wiki_images/Form%20fields.png)
 ## Add / remove pattern
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/%20remove%20pattern.png)
 ## Modals
