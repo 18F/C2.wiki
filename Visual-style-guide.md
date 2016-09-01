@@ -33,3 +33,6 @@ We are using a responsive grid framework by Foundation.
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Modals.png)
 ## Tool tips + new feature
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Tool%20tips.png)
+
+# Email design
+Here's a link to the [latest sketch file.](https://drive.google.com/open?id=0B5cw7Ca2CjsyZmItRk5TRjAzTzg)
