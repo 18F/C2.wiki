@@ -1,4 +1,5 @@
 C2's style guide is a "living" document. Here's a link to the [latest sketch file.](https://drive.google.com/open?id=0B5cw7Ca2CjsyWE1hc2R4b0dQb1E)
+All redesigned pages of the application are mocked up in [sketch](https://drive.google.com/open?id=0B5cw7Ca2CjsyMk9TTUNFeTRxa1k). 
 
 ## Logo
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Logo.png)
@@ -35,4 +36,6 @@ We are using a responsive grid framework by Foundation.
 ![](https://github.com/18F/C2/blob/master/doc/wiki_images/Tool%20tips.png)
 
 # Email design
+Example redesigned email
+
 Here's a link to the [latest sketch file.](https://drive.google.com/open?id=0B5cw7Ca2CjsyZmItRk5TRjAzTzg)
