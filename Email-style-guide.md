@@ -2,4 +2,4 @@
 Here's a link to the [latest sketch file.](https://drive.google.com/open?id=0B5cw7Ca2CjsyZmItRk5TRjAzTzg)
 
 ## Example redesigned email
-![Requester New Request Confirmation](https://drive.google.com/open?id=0B5cw7Ca2CjsyWTlqR2FEN3FYZ0E)
+![Requester New Request Confirmation](https://github.com/18F/C2/blob/master/doc/wiki_images/email/1._Requester_New_Request_Confirmation_1.png)
